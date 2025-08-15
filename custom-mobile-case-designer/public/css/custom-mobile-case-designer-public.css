@@ -1,0 +1,52 @@
+/* custom-mobile-case-designer/public/css/custom-mobile-case-designer-public.css */
+
+/* Split-screen layout for the customizer */
+.customizer-layout {
+    display: flex;
+    flex-wrap: wrap; /* Allow wrapping for smaller screens */
+    margin-left: -20px; /* Counteract padding on columns */
+    margin-right: -20px;
+}
+
+.customizer-tools {
+    flex: 1 1 300px; /* Flex-grow, flex-shrink, flex-basis */
+    padding: 20px;
+    border-right: 1px solid #ddd;
+    box-sizing: border-box;
+}
+
+.customizer-preview {
+    flex: 2 1 600px; /* Takes up more space */
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+/* RTL support */
+body.rtl .customizer-tools {
+    border-right: none;
+    border-left: 1px solid #ddd;
+}
+
+/* Responsive adjustments */
+@media (max-width: 920px) {
+    .customizer-layout {
+        flex-direction: column;
+    }
+
+    .customizer-tools {
+        border-right: none;
+        border-bottom: 1px solid #ddd;
+        flex-basis: auto; /* Reset basis */
+    }
+
+    body.rtl .customizer-tools {
+        border-left: none;
+    }
+
+    .customizer-preview {
+        flex-basis: auto; /* Reset basis */
+    }
+}
