@@ -1,0 +1,12 @@
+#cmcd-customization-area-container {
+    position: relative;
+    max-width: 100%;
+    overflow: auto;
+}
+
+#cmcd-admin-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    cursor: crosshair;
+}

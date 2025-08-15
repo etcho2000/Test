@@ -1,0 +1,98 @@
+# Copyright (C) 2025 Jules
+# This file is distributed under the same license as the Custom Mobile Case Designer plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Custom Mobile Case Designer 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/custom-mobile-case-designer\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-08-14 20:02:45+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: Jules\n"
+
+#: ../admin/class-custom-mobile-case-designer-admin.php:125
+msgid "Customization Area"
+msgstr ""
+
+#: ../admin/class-custom-mobile-case-designer-admin.php:137
+msgid "Please set a featured image for the product first."
+msgstr ""
+
+#: ../includes/class-custom-mobile-case-designer.php:210
+msgid "Clipart"
+msgstr ""
+
+#: ../includes/class-custom-mobile-case-designer.php:211
+msgid "Add New"
+msgstr ""
+
+#: ../includes/class-custom-mobile-case-designer.php:212
+msgid "Add New Clipart"
+msgstr ""
+
+#: ../templates/customize-page-template.php:14
+msgid "Customize Your Case"
+msgstr ""
+
+#: ../templates/customize-page-template.php:21
+msgid "Text"
+msgstr ""
+
+#: ../templates/customize-page-template.php:22
+msgid "Add Text"
+msgstr ""
+
+#: ../templates/customize-page-template.php:24
+msgid "Your Text Here"
+msgstr ""
+
+#: ../templates/customize-page-template.php:25
+msgid "Font:"
+msgstr ""
+
+#: ../templates/customize-page-template.php:32
+msgid "Color:"
+msgstr ""
+
+#: ../templates/customize-page-template.php:34
+msgid "Size:"
+msgstr ""
+
+#: ../templates/customize-page-template.php:40
+msgid "Clipart"
+msgstr ""
+
+#: ../templates/customize-page-template.php:51
+msgid "Upload Image"
+msgstr ""
+
+#: ../templates/customize-page-template.php:57
+msgid "Drawing"
+msgstr ""
+
+#: ../templates/customize-page-template.php:58
+msgid "Drawing Mode"
+msgstr ""
+
+#: ../templates/customize-page-template.php:67
+msgid "Controls"
+msgstr ""
+
+#: ../templates/customize-page-template.php:69
+msgid "Undo"
+msgstr ""
+
+#: ../templates/customize-page-template.php:70
+msgid "Redo"
+msgstr ""
+
+#: ../templates/customize-page-template.php:71
+msgid "Reset"
+msgstr ""
+
+#: ../templates/customize-page-template.php:76
+msgid "Save Design"
+msgstr ""
